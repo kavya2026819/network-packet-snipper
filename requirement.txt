@@ -1,0 +1,17 @@
+FINAL ANSWER (just copy this exactly)
+scapy==2.5.0
+streamlit==1.30.0
+📌 Explanation (simple)
+scapy → for packet sniffing
+streamlit → for UI (if you used it)
+⚠️ If you DID NOT use UI (only main.py)
+
+Then use only:
+
+scapy==2.5.0
+🎯 Important Rules
+
+✔ Only library names
+✔ One per line
+✔ No pip install, no import
+
